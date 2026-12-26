@@ -83,8 +83,8 @@ class Thumby : public GraphicsBuffer{
     void sendCommand(uint8_t command);
     void setBrightness(uint8_t brightness);
     bool isPressed(uint8_t mask);
-    int8_t linkPack(uint8_t* dataBuf, uint16_t dataBufLen, uint8_t* packedBuf, uint16_t packedBufLen);
-    int8_t linkUnpack(uint8_t* packedBuf, uint16_t packedBufLen, uint8_t* dataBuf, uint16_t dataBufLen);
+    int16_t linkPack(uint8_t* dataBuf, uint16_t dataBufLen, uint8_t* packedBuf, uint16_t packedBufLen);
+    int16_t linkUnpack(uint8_t* packedBuf, uint16_t packedBufLen, uint8_t* dataBuf, uint16_t dataBufLen);
     void play(uint32_t freq, uint16_t duty = 32768);
     void stopPlay();
 };
